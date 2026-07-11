@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MajorMap - Contact Us</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      <img src="assets/majormap-logo.png" alt="MajorMap logo">
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="flowchart.html">Flowchart</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="login-register.html">Login/Register</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+
+  <main class="form-page">
+    <form class="card" action="#" method="post">
+      <h1>Contact Us</h1>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="topic">Topic</label>
+      <select id="topic" name="topic">
+        <option>Course planning</option>
+        <option>Login help</option>
+        <option>Requirements checklist</option>
+      </select>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5"></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>MajorMap - Internet Programming 301</p>
+  </footer>
+</body>
+</html>
